@@ -10,19 +10,9 @@
 ```
 ## Aggregated Entities
 
-### Cluster/Block/District/Assembly/Parliament
+### Cluster/Block/District/Assembly/Parliament/Pincode
 ```
- - /(cluster|block|district|assembly|parliament)/
- - /(cluster|block|district|assembly|parliament)/?text=foobar&bbox=a.b,c.d # search
- - /(cluster|block|district|assembly|parliament)/<name>/ # get aggregations
- - /(cluster|block|district|assembly|parliament)/<name>/schools/?bbox=a.b,c.d # get schools
-```
-> FIXME: Cluster/Block names can be duplicate, they are unique combined with Block/District names
-
-### Pincode
-```
- - /pincode/
- - /pincode/?text=12345&bbox=a.b,c.d # search
- - /pincode/<code>/ # get aggregations
- - /pincode/<code>/schools/?bbox=a.b,c.d # get schools
-```
+ - /(cluster|block|district|assembly|parliament|pincode)/
+ - /(cluster|block|district|assembly|parliament|pincode)/?text=foobar&bbox=a.b,c.d # search
+ - /(cluster|block|district|assembly|parliament|pincode)/<slug>/ # get aggregations
+ - /(cluster|block|district|assembly|parliament|pincode)/<slug>/schools/?bbox=a.b,c.d # get schools
